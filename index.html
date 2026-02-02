@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>For Gauri ❤️</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial;
+    background:linear-gradient(135deg,#ff5f9e,#ffc371);
+    text-align:center;
+    color:white;
+}
+
+.container{
+    padding:30px;
+}
+
+button{
+    padding:12px 25px;
+    font-size:18px;
+    border:none;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+#yes{
+    background:#ff004f;
+    color:white;
+}
+
+#no{
+    background:white;
+    color:#ff004f;
+    position:absolute;
+}
+
+.hidden{
+    display:none;
+}
+
+.gifts{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:20px;
+    margin-top:30px;
+}
+
+.gift{
+    background:rgba(255,255,255,0.25);
+    padding:20px;
+    border-radius:20px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.gift:hover{
+    transform:scale(1.05);
+}
+
+.content{
+    display:none;
+    margin-top:10px;
+}
+
+img{
+    width:100%;
+    border-radius:15px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+<h1>Hey Gauri 💖</h1>
+<h2>Do you love me? 😳</h2>
+
+<button id="yes">Yes 😍</button>
+<button id="no">No 🙄</button>
+
+<div id="surprise" class="hidden">
+<h2>Yayyy 🥰 I knew it Gauri ❤️</h2>
+
+<div class="gifts">
+
+<!-- BOX 1 -->
+<div class="gift" onclick="openGift(1)">
+<h3>🎁 Gift Box 1</h3>
+<p>(Click to open)</p>
+<div class="content" id="gift1">
+<img src="chat.jpg">
+<p>Our first chat… where my world changed 💕</p>
+</div>
+</div>
+
+<!-- BOX 2 -->
+<div class="gift" onclick="openGift(2)">
+<h3>🎁 Gift Box 2</h3>
+<p>(Click to open)</p>
+<div class="content" id="gift2">
+<p style="font-size:40px">
+🧸🎂🎈💖😘💋❤️
+</p>
+<p>Just like you Gauri — cute, sweet 😘</p>
+</div>
+</div>
+
+<!-- BOX 3 -->
+<div class="gift" onclick="openGift(3)">
+<h3>🎁 Gift Box 3</h3>
+<p>(Click to open)</p>
+<div class="content" id="gift3">
+<p>
+Gauri, you are the most beautiful part of my life.  
+Your smile heals me, your voice calms me,  
+and your love completes me.  
+Every day with you is my favorite day ❤️
+</p>
+</div>
+</div>
+
+<!-- BOX 4 -->
+<div class="gift" onclick="openGift(4)">
+<h3>🎁 Gift Box 4</h3>
+<p>(Click to open)</p>
+<div class="content" id="gift4">
+<img src="bnw1.jpg">
+<img src="bnw2.jpg">
+<p>Our memories… forever in my heart 💖</p>
+</div>
+</div>
+
+</div>
+</div>
+</div>
+
+<script>
+let noBtn=document.getElementById("no");
+let yesBtn=document.getElementById("yes");
+let surprise=document.getElementById("surprise");
+
+noBtn.onmouseover=function(){
+    noBtn.style.left=Math.random()*300+"px";
+    noBtn.style.top=Math.random()*300+"px";
+}
+
+yesBtn.onclick=function(){
+    surprise.classList.remove("hidden");
+}
+
+function openGift(num){
+    document.getElementById("gift"+num).style.display="block";
+}
+</script>
+
+</body>
+</html>
